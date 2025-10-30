@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>CALCULATOR</h1>
+    <h4>1st Number</h4>
+    <input type="number" name="" id="num1">
+    <h4>Operators</h4>
+    <input type="text" name="" id="operator">
+    <h4>2nd Number</h4>
+    <input type="number" name="" id="num2">
+    <button onclick="calculator()">Compute</button>
+    <p id="result">
+    </p>
+    </div>
+    
+
+    <script>
+        function calculator() {
+            var num1 = Number(document.getElementById('num1').value);
+            var num2 = Number(document.getElementById('num2').value);
+            var op = document.getElementById('operator').value;
+            var result;
+    
+         switch (op) {
+                case '+':
+                    result = num1 + num2;
+                    break;
+                case '-':
+                    result = num1 - num2;
+                    break;
+                case '*':
+                    result = num1 * num2;
+                    break;
+                case '/':
+                    if (num2 !== 0) {
+                        result = num1 / num2;
+                    } else {
+                        result = 'Error';
+                    }
+                    break;
+                default:
+                    result = 'Error';
+                    break;
+            }
+            document.getElementById('result').innerText = 'Result: ' + result;
+        }
+    </script>
+
+</body>
+</html>

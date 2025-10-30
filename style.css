@@ -1,0 +1,35 @@
+*{
+    padding:0%;
+    margin: 0%;
+}
+.container{
+    background-color: rgb(70, 236, 145);
+    height: 278px;
+    width: 200px;
+    margin: 279px;
+    border-radius: 15px;
+}
+h1{
+    text-align: center;
+    padding: 5px;
+}
+h4{
+    text-align: center;
+    padding: 5px;
+}
+input{
+    text-align: center;
+    padding: 5px;
+    width: 90%; 
+    margin-bottom: 5px; 
+}
+button{
+    padding: 8px;
+    margin-left: 65px;
+    text-align: center;
+}
+p{
+    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
+}
